@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "Please cite the position paper using the reference below."
+title: "AI for Finance Should Move Beyond Human-Designed Workflows"
+url: "https://finstep-ai.github.io/Rethinking_Fin_AI_BMK/"
+authors:
+  - given-names: Jiacheng
+    family-names: Lu
+  - given-names: Qixuan
+    family-names: Yang
+  - given-names: Sinuo
+    family-names: Wang
+  - given-names: Tao
+    family-names: Song
+  - given-names: Rui
+    family-names: Sun
+  - given-names: Jing
+    family-names: Li
+  - given-names: Daxin
+    family-names: Jiang
+  - given-names: Zuo
+    family-names: Bai
+  - given-names: Haibing
+    family-names: Guan
+preferred-citation:
+  type: unpublished
+  title: "AI for Finance Should Move Beyond Human-Designed Workflows"
+  authors:
+    - given-names: Jiacheng
+      family-names: Lu
+    - given-names: Qixuan
+      family-names: Yang
+    - given-names: Sinuo
+      family-names: Wang
+    - given-names: Tao
+      family-names: Song
+    - given-names: Rui
+      family-names: Sun
+    - given-names: Jing
+      family-names: Li
+    - given-names: Daxin
+      family-names: Jiang
+    - given-names: Zuo
+      family-names: Bai
+    - given-names: Haibing
+      family-names: Guan
+  year: 2026
+  month: 12
+  date-published: "2026-12-22"
+  notes: "Position paper, preprint"
+  url: "https://finstep-ai.github.io/Rethinking_Fin_AI_BMK/"
