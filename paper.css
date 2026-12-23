@@ -89,7 +89,7 @@ nav svg {
 }
 .primary:hover { color: white; background: var(--ink); }
 
-.content, #citation, footer { border-top: 1px solid var(--line); padding: 24px 0; }
+.content, #citation { border-top: 1px solid var(--line); padding: 24px 0; }
 .content {
   display: grid;
   grid-template-columns: minmax(0, 2.1fr) minmax(290px, 1fr);
@@ -168,9 +168,6 @@ pre {
   overflow-wrap: anywhere;
 }
 
-footer .label { display: block; margin-bottom: 0.6rem; }
-footer a { font: 1.15rem/1.5 var(--serif); }
-
 @media (max-width: 960px) {
   .content { grid-template-columns: 1fr; gap: 24px; }
   .authors { text-wrap: wrap; }
@@ -187,7 +184,7 @@ footer a { font: 1.15rem/1.5 var(--serif); }
   nav { gap: 0.4rem 1rem; justify-content: space-between; margin: 18px 0; }
   nav a { font-size: 0.87rem; }
   .primary { padding: 0.5rem 0.85rem; }
-  .content, #citation, footer { padding: 22px 0; }
+  .content, #citation { padding: 22px 0; }
   .abstract p { font-size: 1.12rem; }
   figure, pre { padding: 18px; }
   pre { font-size: 0.8rem; }
